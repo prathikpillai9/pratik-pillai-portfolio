@@ -1,0 +1,9 @@
+{
+  "email": "",
+  "categories": ["Cinematography","Ad films","Ad stories by me","AI ads","AI reels","Long-form videos","Reels"],
+  "films": [
+    {"slug":"after-the-rain","title":"After the rain","category":"Cinematography","role":"Cinematography study","poster":"/media/0.jpg","preview":"/media/0.mp4","fullVideo":"/media/0.mp4","previewStart":0,"featured":true,"sample":true},
+    {"slug":"in-the-fold","title":"In the fold","category":"Ad films","role":"Advertising study","poster":"/media/1.jpg","preview":"/media/1.mp4","fullVideo":"/media/1.mp4","previewStart":0,"featured":true,"sample":true},
+    {"slug":"other-orbit","title":"Other orbit","category":"AI ads","role":"AI film study","poster":"/media/2.jpg","preview":"/media/2.mp4","fullVideo":"/media/2.mp4","previewStart":0,"featured":true,"sample":true}
+  ]
+}
